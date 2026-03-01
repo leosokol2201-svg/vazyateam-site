@@ -1,76 +1,100 @@
-
 <!DOCTYPE html>
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+
 <title>VAZYA TEAM</title>
 
 <style>
 
 body{
 margin:0;
-background:#0b0b0b;
-color:white;
 font-family:Arial;
-}
-
-header{
-background:black;
-padding:20px;
-text-align:center;
-border-bottom:2px solid lime;
-}
-
-h1{
-color:lime;
-font-size:40px;
-}
-
-nav a{
+background:#050505;
 color:white;
-margin:15px;
-text-decoration:none;
-font-weight:bold;
+overflow-x:hidden;
 }
 
-.section{
-padding:50px;
+/* HERO */
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+background:
+linear-gradient(rgba(0,0,0,0.7),
+rgba(0,0,0,0.9)),
+url("https://images.unsplash.com/photo-1542751371-adc38448a05e");
+background-size:cover;
+background-position:center;
 text-align:center;
 }
 
-.card{
-background:#111;
-margin:20px auto;
-padding:25px;
-width:80%;
-border-radius:15px;
-box-shadow:0 0 15px lime;
+.hero h1{
+font-size:60px;
+color:lime;
+animation:glow 2s infinite alternate;
 }
 
-.player{
-display:inline-block;
-background:#151515;
-padding:20px;
-margin:10px;
-border-radius:10px;
-width:200px;
+@keyframes glow{
+from{ text-shadow:0 0 10px lime;}
+to{ text-shadow:0 0 30px lime;}
 }
 
 button{
+padding:15px 30px;
 background:lime;
 border:none;
-padding:15px;
 font-size:18px;
 border-radius:10px;
 cursor:pointer;
+}
+
+/* TEAM */
+.section{
+padding:60px;
+text-align:center;
+}
+
+.players{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.player{
+background:#111;
+margin:15px;
+padding:25px;
+width:220px;
+border-radius:15px;
+transition:0.3s;
+}
+
+.player:hover{
+transform:scale(1.1);
+box-shadow:0 0 20px lime;
+}
+
+/* JOIN */
+.join{
+background:#0a0a0a;
+padding:60px;
+}
+
+input{
+padding:10px;
+margin:10px;
+border-radius:8px;
+border:none;
 }
 
 footer{
 background:black;
 padding:20px;
 text-align:center;
-margin-top:40px;
 }
 
 </style>
@@ -78,74 +102,62 @@ margin-top:40px;
 
 <body>
 
-<header>
-<h1>🎮 VAZYA TEAM</h1>
-<nav>
-<a href="#about">О нас</a>
-<a href="#team">Состав</a>
-<a href="#media">Медиа</a>
-<a href="#contact">Контакты</a>
-</nav>
-</header>
-
-<div class="section" id="about">
-<div class="card">
-<h2>🔥 О команде</h2>
-<p>
-VAZYA TEAM — киберспортивная команда,
-участвующая в турнирах и развивающая новое поколение игроков.
-</p>
-</div>
+<div class="hero">
+<h1>VAZYA TEAM</h1>
+<p>Future Esports Champions</p>
+<a href="https://t.me/yourchannel">
+<button>Наш Telegram</button>
+</a>
 </div>
 
-<div class="section" id="team">
+<div class="section">
 <h2>🏆 Состав</h2>
+
+<div class="players">
 
 <div class="player">
 <h3>Captain</h3>
-<p>Role: IGL</p>
+<p>IGL</p>
 </div>
 
 <div class="player">
-<h3>Player 2</h3>
-<p>Role: Entry</p>
+<h3>Sniper</h3>
+<p>AWP</p>
 </div>
 
 <div class="player">
-<h3>Player 3</h3>
-<p>Role: Sniper</p>
+<h3>Entry</h3>
+<p>Rifler</p>
 </div>
 
 <div class="player">
-<h3>Player 4</h3>
-<p>Role: Support</p>
+<h3>Support</h3>
+<p>Team play</p>
 </div>
 
 <div class="player">
-<h3>Player 5</h3>
-<p>Role: Lurker</p>
+<h3>Lurker</h3>
+<p>Clutch</p>
 </div>
 
 </div>
-
-<div class="section" id="media">
-<div class="card">
-<h2>🎬 Медиа</h2>
-<p>Скоро здесь будут хайлайты команды.</p>
-</div>
 </div>
 
-<div class="section" id="contact">
-<div class="card">
-<h2>📢 Мы в Telegram</h2>
-<a href="https://t.me/yourchannel">
-<button>Перейти в Telegram</button>
-</a>
-</div>
+<div class="join">
+<h2>🔥 Вступить в команду</h2>
+
+<input placeholder="Ник">
+<br>
+<input placeholder="Возраст">
+<br>
+<input placeholder="Роль">
+<br>
+
+<button>Отправить заявку</button>
 </div>
 
 <footer>
-<p>© 2026 VAZYA TEAM</p>
+<p>© 2026 VAZYA TEAM ESPORTS</p>
 </footer>
 
 </body>
